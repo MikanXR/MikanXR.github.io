@@ -103,7 +103,7 @@ const config: Config = {
       title: 'MikanXR',
       logo: {
         alt: 'MikanXR',
-        src: 'img/favicon.ico',
+        src: 'img/logo.svg',
       },
       items: [
         {
@@ -162,7 +162,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} MikanXR. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} MikanXR. Logo art by <a href="https://whitefoxdesigns.net/" target="_blank" rel="noopener noreferrer">Whitefox Designs</a>. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

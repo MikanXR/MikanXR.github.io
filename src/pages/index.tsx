@@ -19,6 +19,7 @@ const docsLabel = <Translate id="home.link.docs">Docs</Translate>;
 const projects: ProjectCardProps[] = [
   {
     title: 'MikanXR',
+    image: '/img/splash/mikanxr.png',
     status: 'preview',
     description: (
       <Translate id="home.project.mikanxr.description">
@@ -34,6 +35,7 @@ const projects: ProjectCardProps[] = [
   },
   {
     title: 'MikanTrack',
+    image: '/img/splash/mikantrack.png',
     status: 'comingSoon',
     description: (
       <Translate id="home.project.mikantrack.description">
@@ -45,6 +47,7 @@ const projects: ProjectCardProps[] = [
   },
   {
     title: 'MikanStudio',
+    image: '/img/splash/mikanstudio.png',
     status: 'comingSoon',
     description: (
       <Translate id="home.project.mikanstudio.description">
@@ -109,15 +112,20 @@ function Hero(): ReactNode {
   return (
     <header className={styles.hero}>
       <div className="container">
-        <Heading as="h1" className={styles.heroTitle}>
-          MikanXR
-        </Heading>
-        <p className={styles.heroTagline}>
-          <Translate id="home.hero.tagline">
-            Open source tools for mixed reality capture, calibration, and
-            compositing.
-          </Translate>
-        </p>
+        <div className={styles.heroBrand}>
+          <img className={styles.heroLogo} src={useBaseUrl('/img/logo.svg')} alt="" />
+          <div>
+            <Heading as="h1" className={styles.heroTitle}>
+              MikanXR
+            </Heading>
+            <p className={styles.heroTagline}>
+              <Translate id="home.hero.tagline">
+                Open source tools for mixed reality capture, calibration, and
+                compositing.
+              </Translate>
+            </p>
+          </div>
+        </div>
         <div className={styles.heroButtons}>
           <Link
             className="button button--primary button--lg"
