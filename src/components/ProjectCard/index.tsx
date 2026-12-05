@@ -2,6 +2,7 @@ import type {ReactNode} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Translate from '@docusaurus/Translate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 import styles from './styles.module.css';
 
@@ -15,6 +16,8 @@ export type ProjectLink = {
 
 export type ProjectCardProps = {
   title: string;
+  /** Site-relative path of an image that stands in for the title text. */
+  image?: string;
   status: ProjectStatus;
   description: ReactNode;
   links?: ProjectLink[];
@@ -45,16 +48,30 @@ function StatusBadge({status}: {status: ProjectStatus}): ReactNode {
 
 export default function ProjectCard({
   title,
+  image,
   status,
   description,
   links = [],
 }: ProjectCardProps): ReactNode {
+  const imageUrl = useBaseUrl(image ?? '');
+
   return (
     <div className={styles.card}>
-      <div className={styles.header}>
-        <h3 className={styles.title}>{title}</h3>
-        <StatusBadge status={status} />
-      </div>
+      {image ? (
+        <>
+          <h3 className={styles.imageTitle}>
+            <img src={imageUrl} alt={title} />
+          </h3>
+          <div className={styles.header}>
+            <StatusBadge status={status} />
+          </div>
+        </>
+      ) : (
+        <div className={styles.header}>
+          <h3 className={styles.title}>{title}</h3>
+          <StatusBadge status={status} />
+        </div>
+      )}
       <p className={styles.description}>{description}</p>
       {links.length > 0 && (
         <div className={styles.links}>
