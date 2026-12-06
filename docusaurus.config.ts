@@ -8,10 +8,12 @@ const repoEditUrl = 'https://github.com/MikanXR/MikanXR.github.io/edit/main/';
 
 // Each product gets its own docs instance: its own folder under docs/, its own
 // sidebar, and its own route under /docs/. The MikanXR instance is the preset's
-// default instance, the others are added as plugins.
+// default instance, the others are added as plugins. Branding is not a product,
+// but it covers every product, so it is an instance of its own beside them.
 const productDocs = [
   {id: 'mikantrack', label: 'MikanTrack'},
   {id: 'mikanstudio', label: 'MikanStudio'},
+  {id: 'branding', label: 'Branding'},
 ];
 
 const config: Config = {
