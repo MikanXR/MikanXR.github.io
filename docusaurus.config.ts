@@ -13,6 +13,7 @@ const repoEditUrl = 'https://github.com/MikanXR/MikanXR.github.io/edit/main/';
 const productDocs = [
   {id: 'mikantrack', label: 'MikanTrack'},
   {id: 'mikanstudio', label: 'MikanStudio'},
+  {id: 'mikantap', label: 'MikanTap'},
   {id: 'branding', label: 'Branding'},
 ];
 

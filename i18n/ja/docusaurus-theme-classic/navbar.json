@@ -34,5 +34,9 @@
   "item.label.Branding": {
     "message": "ブランディング",
     "description": "Navbar item with label Branding"
+  },
+  "item.label.MikanTap": {
+    "message": "MikanTap",
+    "description": "Navbar item with label MikanTap"
   }
 }

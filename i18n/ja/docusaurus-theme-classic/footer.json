@@ -46,5 +46,9 @@
   "link.item.label.Branding": {
     "message": "ブランディング",
     "description": "The label of footer link with label=Branding linking to /docs/branding"
+  },
+  "link.item.label.MikanTap": {
+    "message": "MikanTap",
+    "description": "The label of footer link with label=MikanTap linking to /docs/mikantap"
   }
 }
