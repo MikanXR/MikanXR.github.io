@@ -450,5 +450,8 @@
   "theme.tags.tagsPageTitle": {
     "message": "タグ",
     "description": "The title of the tag list page"
+  },
+  "home.project.mikantap.description": {
+    "message": "別のマシンから MikanXR エディターへ、透過付きの映像をピア接続のビデオストリームとして送信します。"
   }
 }

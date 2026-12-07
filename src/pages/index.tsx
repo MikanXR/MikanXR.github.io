@@ -56,6 +56,21 @@ const projects: ProjectCardProps[] = [
     ),
     links: [{label: docsLabel, to: '/docs/mikanstudio'}],
   },
+  {
+    title: 'MikanTap',
+    image: '/img/splash/mikantap.png',
+    status: 'preview',
+    description: (
+      <Translate id="home.project.mikantap.description">
+        Sends a picture with transparency from another machine to a MikanXR
+        editor, as a video stream over a peer connection.
+      </Translate>
+    ),
+    links: [
+      {label: docsLabel, to: '/docs/mikantap', primary: true},
+      {label: githubLabel, to: 'https://github.com/MikanXR/MikanTap'},
+    ],
+  },
 ];
 
 const integrations: ProjectCardProps[] = [
