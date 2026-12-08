@@ -20,7 +20,7 @@ Pushing to `main` builds and deploys the site through the `Deploy site` GitHub A
 - `src/pages/index.tsx`: the landing page
 - `src/components/ProjectCard/`: the project and integration cards on the landing page
 - `src/css/custom.css`: the site palette
-- `docs/mikanxr/`, `docs/mikantrack/`, `docs/mikanstudio/`, `docs/mikantap/`, `docs/mikanarstreamer/`: one docs instance per product, served at `/docs/<product>`
+- `docs/mikanxr/`, `docs/mikantrack/`, `docs/mikanstudio/`, `docs/mikantap/`, `docs/mikanarstreamer/`, `docs/mikanrelay/`, `docs/unreal/`, `docs/unity/`, `docs/vnyan/`, `docs/warudo/`: one docs instance per product, served at `/docs/<product>`
 - `docs/branding/`: the branding page, a docs instance of its own served at `/docs/branding`. Its images are in `static/img/branding/`
 - `sidebars.ts`: the sidebar shared by all docs instances, generated from each folder's structure
 - `i18n/ja/`: Japanese translations
