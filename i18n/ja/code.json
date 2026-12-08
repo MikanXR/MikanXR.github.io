@@ -453,5 +453,8 @@
   },
   "home.project.mikantap.description": {
     "message": "別のマシンから MikanXR エディターへ、透過付きの映像をピア接続のビデオストリームとして送信します。"
+  },
+  "home.project.mikanarstreamer.description": {
+    "message": "カメラの映像とトラッキングした姿勢を MikanXR エディターへ送信し、エディターの合成映像を iPhone に表示する iPhone アプリです。"
   }
 }

@@ -1,6 +1,6 @@
 # MikanXR.github.io
 
-The organization site served at [mikanxr.org](https://mikanxr.org): the landing page plus the user documentation for MikanXR, MikanTrack, MikanStudio, and MikanTap. Built with [Docusaurus](https://docusaurus.io/).
+The organization site served at [mikanxr.org](https://mikanxr.org): the landing page plus the user documentation for MikanXR, MikanTrack, MikanStudio, MikanTap, and MikanARStreamer. Built with [Docusaurus](https://docusaurus.io/).
 
 ## Working on the site
 
@@ -20,7 +20,7 @@ Pushing to `main` builds and deploys the site through the `Deploy site` GitHub A
 - `src/pages/index.tsx`: the landing page
 - `src/components/ProjectCard/`: the project and integration cards on the landing page
 - `src/css/custom.css`: the site palette
-- `docs/mikanxr/`, `docs/mikantrack/`, `docs/mikanstudio/`, `docs/mikantap/`: one docs instance per product, served at `/docs/<product>`
+- `docs/mikanxr/`, `docs/mikantrack/`, `docs/mikanstudio/`, `docs/mikantap/`, `docs/mikanarstreamer/`: one docs instance per product, served at `/docs/<product>`
 - `docs/branding/`: the branding page, a docs instance of its own served at `/docs/branding`. Its images are in `static/img/branding/`
 - `sidebars.ts`: the sidebar shared by all docs instances, generated from each folder's structure
 - `i18n/ja/`: Japanese translations
