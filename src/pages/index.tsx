@@ -86,6 +86,21 @@ const projects: ProjectCardProps[] = [
       {label: githubLabel, to: 'https://github.com/MikanXR/MikanARStreamer'},
     ],
   },
+  {
+    title: 'MikanRelay',
+    status: 'preview',
+    description: (
+      <Translate id="home.project.mikanrelay.description">
+        The relay service whose lobbies MikanXR remote clients and MikanStudio
+        collab sessions meet in, and which hands out the TURN servers their
+        peer connections fall back to.
+      </Translate>
+    ),
+    links: [
+      {label: docsLabel, to: '/docs/mikanrelay', primary: true},
+      {label: githubLabel, to: 'https://github.com/MikanXR/MikanRelay'},
+    ],
+  },
 ];
 
 const integrations: ProjectCardProps[] = [
@@ -98,7 +113,10 @@ const integrations: ProjectCardProps[] = [
         scene as actors, and publishes render targets back to the compositor.
       </Translate>
     ),
-    links: [{label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_UE'}],
+    links: [
+      {label: docsLabel, to: '/docs/unreal', primary: true},
+      {label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_UE'},
+    ],
   },
   {
     title: 'Unity',
@@ -109,7 +127,10 @@ const integrations: ProjectCardProps[] = [
         MikanXR client API.
       </Translate>
     ),
-    links: [{label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_Unity'}],
+    links: [
+      {label: docsLabel, to: '/docs/unity', primary: true},
+      {label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_Unity'},
+    ],
   },
 ];
 
@@ -123,7 +144,10 @@ const applicationIntegrations: ProjectCardProps[] = [
         application.
       </Translate>
     ),
-    links: [{label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_VNyan'}],
+    links: [
+      {label: docsLabel, to: '/docs/vnyan', primary: true},
+      {label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_VNyan'},
+    ],
   },
   {
     title: 'Warudo',
@@ -134,7 +158,10 @@ const applicationIntegrations: ProjectCardProps[] = [
         application.
       </Translate>
     ),
-    links: [{label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_Warudo'}],
+    links: [
+      {label: docsLabel, to: '/docs/warudo', primary: true},
+      {label: githubLabel, to: 'https://github.com/MikanXR/MikanXR_Warudo'},
+    ],
   },
 ];
 
