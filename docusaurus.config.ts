@@ -15,6 +15,11 @@ const productDocs = [
   {id: 'mikanstudio', label: 'MikanStudio'},
   {id: 'mikantap', label: 'MikanTap'},
   {id: 'mikanarstreamer', label: 'MikanARStreamer'},
+  {id: 'mikanrelay', label: 'MikanRelay'},
+  {id: 'unreal', label: 'Unreal Engine plugin'},
+  {id: 'unity', label: 'Unity package'},
+  {id: 'vnyan', label: 'VNyan plugin'},
+  {id: 'warudo', label: 'Warudo mod'},
   {id: 'branding', label: 'Branding'},
 ];
 
