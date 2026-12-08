@@ -71,6 +71,21 @@ const projects: ProjectCardProps[] = [
       {label: githubLabel, to: 'https://github.com/MikanXR/MikanTap'},
     ],
   },
+  {
+    title: 'MikanARStreamer',
+    image: '/img/splash/mikanarstreamer.png',
+    status: 'preview',
+    description: (
+      <Translate id="home.project.mikanarstreamer.description">
+        An iPhone app that streams its camera's video and tracked pose to a
+        MikanXR editor, and shows the editor's composite on the phone.
+      </Translate>
+    ),
+    links: [
+      {label: docsLabel, to: '/docs/mikanarstreamer', primary: true},
+      {label: githubLabel, to: 'https://github.com/MikanXR/MikanARStreamer'},
+    ],
+  },
 ];
 
 const integrations: ProjectCardProps[] = [

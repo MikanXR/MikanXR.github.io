@@ -38,5 +38,9 @@
   "item.label.MikanTap": {
     "message": "MikanTap",
     "description": "Navbar item with label MikanTap"
+  },
+  "item.label.MikanARStreamer": {
+    "message": "MikanARStreamer",
+    "description": "Navbar item with label MikanARStreamer"
   }
 }

@@ -14,6 +14,7 @@ const productDocs = [
   {id: 'mikantrack', label: 'MikanTrack'},
   {id: 'mikanstudio', label: 'MikanStudio'},
   {id: 'mikantap', label: 'MikanTap'},
+  {id: 'mikanarstreamer', label: 'MikanARStreamer'},
   {id: 'branding', label: 'Branding'},
 ];
 

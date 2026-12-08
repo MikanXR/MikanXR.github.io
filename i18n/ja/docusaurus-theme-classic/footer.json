@@ -50,5 +50,9 @@
   "link.item.label.MikanTap": {
     "message": "MikanTap",
     "description": "The label of footer link with label=MikanTap linking to /docs/mikantap"
+  },
+  "link.item.label.MikanARStreamer": {
+    "message": "MikanARStreamer",
+    "description": "The label of footer link with label=MikanARStreamer linking to /docs/mikanarstreamer"
   }
 }
