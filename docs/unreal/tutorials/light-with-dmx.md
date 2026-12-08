@@ -1,7 +1,6 @@
 ---
 title: "Light a level with Mikan DMX fixtures"
 sidebar_position: 3
-draft: true
 ---
 
 # Light a level with Mikan DMX fixtures

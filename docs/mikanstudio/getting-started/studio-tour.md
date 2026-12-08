@@ -1,7 +1,6 @@
 ---
 title: "A tour of the studio"
 sidebar_position: 3
-draft: true
 ---
 
 # A tour of the studio

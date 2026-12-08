@@ -1,7 +1,6 @@
 ---
 title: "Scenes, stages, and transforms"
 sidebar_position: 2
-draft: true
 ---
 
 # Scenes, stages, and transforms

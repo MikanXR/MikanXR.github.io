@@ -1,7 +1,6 @@
 ---
 title: "Object model"
 sidebar_position: 1
-draft: true
 ---
 
 # Object model

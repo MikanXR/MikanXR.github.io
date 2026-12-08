@@ -1,7 +1,6 @@
 ---
 title: "Cameras and video sources"
 sidebar_position: 3
-draft: true
 ---
 
 # Cameras and video sources

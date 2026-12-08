@@ -1,7 +1,6 @@
 ---
 title: "Tests and headless tools"
 sidebar_position: 18
-draft: true
 ---
 
 # Tests and headless tools

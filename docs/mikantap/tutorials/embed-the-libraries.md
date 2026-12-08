@@ -1,7 +1,6 @@
 ---
 title: "Embed the MikanTap libraries in your own app"
 sidebar_position: 2
-draft: true
 ---
 
 # Embed the MikanTap libraries in your own app

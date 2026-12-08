@@ -1,7 +1,6 @@
 ---
 title: "Publish depth"
 sidebar_position: 3
-draft: true
 ---
 
 # Publish depth

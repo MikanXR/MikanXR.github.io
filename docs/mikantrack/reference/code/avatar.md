@@ -1,7 +1,6 @@
 ---
 title: "Avatar"
 sidebar_position: 12
-draft: true
 ---
 
 # Avatar

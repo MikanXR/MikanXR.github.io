@@ -1,7 +1,6 @@
 ---
 title: "Use the editor's DMX lights"
 sidebar_position: 4
-draft: true
 ---
 
 # Use the editor's DMX lights

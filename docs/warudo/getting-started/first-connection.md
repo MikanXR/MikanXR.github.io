@@ -1,7 +1,6 @@
 ---
 title: "Your first connection"
 sidebar_position: 3
-draft: true
 ---
 
 # Your first connection

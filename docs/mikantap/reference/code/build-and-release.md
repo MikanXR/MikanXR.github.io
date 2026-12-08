@@ -1,7 +1,6 @@
 ---
 title: "Build and release"
 sidebar_position: 8
-draft: true
 ---
 
 # Build and release

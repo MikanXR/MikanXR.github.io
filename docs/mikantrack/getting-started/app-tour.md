@@ -1,7 +1,6 @@
 ---
 title: "A tour of the app"
 sidebar_position: 4
-draft: true
 ---
 
 # A tour of the app

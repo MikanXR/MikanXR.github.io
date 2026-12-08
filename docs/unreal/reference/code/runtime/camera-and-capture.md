@@ -1,7 +1,6 @@
 ---
 title: "Camera and capture"
 sidebar_position: 7
-draft: true
 ---
 
 # Camera and capture

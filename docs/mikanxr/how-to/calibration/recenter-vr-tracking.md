@@ -1,7 +1,6 @@
 ---
 title: "Recenter VR tracking"
 sidebar_position: 4
-draft: true
 ---
 
 # Recenter VR tracking

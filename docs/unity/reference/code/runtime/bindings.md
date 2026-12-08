@@ -1,7 +1,6 @@
 ---
 title: "Bindings"
 sidebar_position: 1
-draft: true
 ---
 
 # Bindings

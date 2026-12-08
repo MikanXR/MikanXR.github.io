@@ -1,7 +1,6 @@
 ---
 title: "Drive a VRM avatar from one front camera"
 sidebar_position: 2
-draft: true
 ---
 
 # Drive a VRM avatar from one front camera

@@ -1,7 +1,6 @@
 ---
 title: "Capture"
 sidebar_position: 10
-draft: true
 ---
 
 # Capture

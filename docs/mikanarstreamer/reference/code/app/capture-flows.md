@@ -1,7 +1,6 @@
 ---
 title: "Guided capture flows"
 sidebar_position: 7
-draft: true
 ---
 
 # Guided capture flows

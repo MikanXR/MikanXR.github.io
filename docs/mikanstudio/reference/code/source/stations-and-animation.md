@@ -1,7 +1,6 @@
 ---
 title: "Stations and animation"
 sidebar_position: 6
-draft: true
 ---
 
 # Stations and animation

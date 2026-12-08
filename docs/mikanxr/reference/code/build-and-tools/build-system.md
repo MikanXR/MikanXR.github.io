@@ -1,7 +1,6 @@
 ---
 title: "Build system"
 sidebar_position: 1
-draft: true
 ---
 
 # Build system

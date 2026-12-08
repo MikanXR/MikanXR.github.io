@@ -1,7 +1,6 @@
 ---
 title: "Building from source"
 sidebar_position: 4
-draft: true
 ---
 
 # Building from source

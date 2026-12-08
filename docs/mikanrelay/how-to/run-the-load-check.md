@@ -1,7 +1,6 @@
 ---
 title: "Run the load check"
 sidebar_position: 6
-draft: true
 ---
 
 # Run the load check

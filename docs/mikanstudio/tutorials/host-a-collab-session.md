@@ -1,7 +1,6 @@
 ---
 title: "Host a collab session"
 sidebar_position: 4
-draft: true
 ---
 
 # Host a collab session

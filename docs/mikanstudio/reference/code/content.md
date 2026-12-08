@@ -1,7 +1,6 @@
 ---
 title: "Content"
 sidebar_position: 4
-draft: true
 ---
 
 # Content

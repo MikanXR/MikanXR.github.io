@@ -1,7 +1,6 @@
 ---
 title: "VMC tracking input"
 sidebar_position: 5
-draft: true
 ---
 
 # VMC tracking input

@@ -1,7 +1,6 @@
 ---
 title: "Assign actor roles"
 sidebar_position: 3
-draft: true
 ---
 
 # Assign actor roles

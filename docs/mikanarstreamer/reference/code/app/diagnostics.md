@@ -1,7 +1,6 @@
 ---
 title: "Diagnostics"
 sidebar_position: 12
-draft: true
 ---
 
 # Diagnostics

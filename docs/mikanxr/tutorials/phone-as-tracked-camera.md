@@ -1,7 +1,6 @@
 ---
 title: "Use an iPhone as a tracked camera"
 sidebar_position: 4
-draft: true
 ---
 
 # Use an iPhone as a tracked camera

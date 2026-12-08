@@ -1,7 +1,6 @@
 ---
 title: "Author a material in the material editor"
 sidebar_position: 8
-draft: true
 ---
 
 # Author a material in the material editor

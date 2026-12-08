@@ -1,7 +1,6 @@
 ---
 title: "Write a relay client"
 sidebar_position: 1
-draft: true
 ---
 
 # Write a relay client

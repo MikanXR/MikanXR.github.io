@@ -1,7 +1,6 @@
 ---
 title: "Compositor and outputs"
 sidebar_position: 6
-draft: true
 ---
 
 # Compositor and outputs

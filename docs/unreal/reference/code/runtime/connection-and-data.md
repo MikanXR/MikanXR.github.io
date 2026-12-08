@@ -1,7 +1,6 @@
 ---
 title: "Connection and data"
 sidebar_position: 2
-draft: true
 ---
 
 # Connection and data

@@ -1,7 +1,6 @@
 ---
 title: "Scene mirror"
 sidebar_position: 3
-draft: true
 ---
 
 # Scene mirror

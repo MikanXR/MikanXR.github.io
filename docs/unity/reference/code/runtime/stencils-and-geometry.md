@@ -1,7 +1,6 @@
 ---
 title: "Stencils and geometry"
 sidebar_position: 4
-draft: true
 ---
 
 # Stencils and geometry

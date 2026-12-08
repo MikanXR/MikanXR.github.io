@@ -1,7 +1,6 @@
 ---
 title: "Switch content with Mikan scenes"
 sidebar_position: 2
-draft: true
 ---
 
 # Switch content with Mikan scenes

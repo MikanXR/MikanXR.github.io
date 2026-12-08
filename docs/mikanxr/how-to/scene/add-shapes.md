@@ -1,7 +1,6 @@
 ---
 title: "Add shapes"
 sidebar_position: 4
-draft: true
 ---
 
 # Add shapes

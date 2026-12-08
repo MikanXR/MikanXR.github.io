@@ -1,7 +1,6 @@
 ---
 title: "Connecting a client application"
 sidebar_position: 7
-draft: true
 ---
 
 # Connecting a client application

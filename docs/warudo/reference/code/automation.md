@@ -1,7 +1,6 @@
 ---
 title: "Automation harness"
 sidebar_position: 5
-draft: true
 ---
 
 # Automation harness

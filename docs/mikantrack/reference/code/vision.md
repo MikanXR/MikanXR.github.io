@@ -1,7 +1,6 @@
 ---
 title: "Vision"
 sidebar_position: 4
-draft: true
 ---
 
 # Vision

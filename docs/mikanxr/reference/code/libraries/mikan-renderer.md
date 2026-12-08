@@ -1,7 +1,6 @@
 ---
 title: "MikanRenderer"
 sidebar_position: 9
-draft: true
 ---
 
 # MikanRenderer

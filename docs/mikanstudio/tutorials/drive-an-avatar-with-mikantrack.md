@@ -1,7 +1,6 @@
 ---
 title: "Drive an avatar with MikanTrack"
 sidebar_position: 1
-draft: true
 ---
 
 # Drive an avatar with MikanTrack

@@ -1,7 +1,6 @@
 ---
 title: "Plugin API"
 sidebar_position: 10
-draft: true
 ---
 
 # Plugin API

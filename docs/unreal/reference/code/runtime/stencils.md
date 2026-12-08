@@ -1,7 +1,6 @@
 ---
 title: "Stencils"
 sidebar_position: 5
-draft: true
 ---
 
 # Stencils

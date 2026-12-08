@@ -1,7 +1,6 @@
 ---
 title: "Your first session"
 sidebar_position: 4
-draft: true
 ---
 
 # Your first session

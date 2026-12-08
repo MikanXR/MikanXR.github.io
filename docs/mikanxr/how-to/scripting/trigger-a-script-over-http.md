@@ -1,7 +1,6 @@
 ---
 title: "Trigger a script over HTTP"
 sidebar_position: 3
-draft: true
 ---
 
 # Trigger a script over HTTP

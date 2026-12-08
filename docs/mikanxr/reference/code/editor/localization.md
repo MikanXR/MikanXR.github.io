@@ -1,7 +1,6 @@
 ---
 title: "Localization"
 sidebar_position: 16
-draft: true
 ---
 
 # Localization

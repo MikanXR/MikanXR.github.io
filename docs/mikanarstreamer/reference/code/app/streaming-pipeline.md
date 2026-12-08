@@ -1,7 +1,6 @@
 ---
 title: "Streaming pipeline"
 sidebar_position: 4
-draft: true
 ---
 
 # Streaming pipeline

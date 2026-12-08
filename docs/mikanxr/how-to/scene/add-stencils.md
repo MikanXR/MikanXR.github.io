@@ -1,7 +1,6 @@
 ---
 title: "Add stencils"
 sidebar_position: 3
-draft: true
 ---
 
 # Add stencils

@@ -1,7 +1,6 @@
 ---
 title: "Imu"
 sidebar_position: 7
-draft: true
 ---
 
 # Imu

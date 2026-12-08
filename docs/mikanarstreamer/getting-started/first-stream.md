@@ -1,7 +1,6 @@
 ---
 title: "Your first stream"
 sidebar_position: 3
-draft: true
 ---
 
 # Your first stream

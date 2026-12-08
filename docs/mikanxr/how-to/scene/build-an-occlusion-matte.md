@@ -1,7 +1,6 @@
 ---
 title: "Build an occlusion matte"
 sidebar_position: 8
-draft: true
 ---
 
 # Build an occlusion matte

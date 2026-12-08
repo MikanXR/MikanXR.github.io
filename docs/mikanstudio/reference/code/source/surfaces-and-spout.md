@@ -1,7 +1,6 @@
 ---
 title: "Surfaces and Spout"
 sidebar_position: 11
-draft: true
 ---
 
 # Surfaces and Spout

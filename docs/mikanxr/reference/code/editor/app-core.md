@@ -1,7 +1,6 @@
 ---
 title: "AppCore"
 sidebar_position: 1
-draft: true
 ---
 
 # AppCore

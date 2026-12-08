@@ -1,7 +1,6 @@
 ---
 title: "Make a release"
 sidebar_position: 5
-draft: true
 ---
 
 # Make a release

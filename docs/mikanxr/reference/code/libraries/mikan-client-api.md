@@ -1,7 +1,6 @@
 ---
 title: "MikanClientAPI"
 sidebar_position: 6
-draft: true
 ---
 
 # MikanClientAPI

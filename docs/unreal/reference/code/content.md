@@ -1,7 +1,6 @@
 ---
 title: "Plugin content"
 sidebar_position: 4
-draft: true
 ---
 
 # Plugin content

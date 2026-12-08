@@ -1,7 +1,6 @@
 ---
 title: "Selection and gizmos"
 sidebar_position: 10
-draft: true
 ---
 
 # Selection and gizmos

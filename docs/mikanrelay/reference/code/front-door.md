@@ -1,7 +1,6 @@
 ---
 title: "Front door"
 sidebar_position: 2
-draft: true
 ---
 
 # Front door

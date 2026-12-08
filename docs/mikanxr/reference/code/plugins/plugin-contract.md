@@ -1,7 +1,6 @@
 ---
 title: "The plugin contract"
 sidebar_position: 1
-draft: true
 ---
 
 # The plugin contract
