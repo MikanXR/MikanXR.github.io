@@ -1,7 +1,6 @@
 ---
 title: "Put a 2D character on stage"
 sidebar_position: 5
-draft: true
 ---
 
 # Put a 2D character on stage

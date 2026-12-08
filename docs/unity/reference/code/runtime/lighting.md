@@ -1,7 +1,6 @@
 ---
 title: "Lighting"
 sidebar_position: 6
-draft: true
 ---
 
 # Lighting

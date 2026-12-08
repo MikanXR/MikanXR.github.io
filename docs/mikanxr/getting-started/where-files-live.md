@@ -1,7 +1,6 @@
 ---
 title: "Where files live"
 sidebar_position: 8
-draft: true
 ---
 
 # Where files live

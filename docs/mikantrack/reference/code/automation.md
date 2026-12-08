@@ -1,7 +1,6 @@
 ---
 title: "Automation"
 sidebar_position: 14
-draft: true
 ---
 
 # Automation

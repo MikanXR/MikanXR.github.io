@@ -1,7 +1,6 @@
 ---
 title: "Running a relay locally"
 sidebar_position: 3
-draft: true
 ---
 
 # Running a relay locally

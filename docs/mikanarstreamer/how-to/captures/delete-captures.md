@@ -1,7 +1,6 @@
 ---
 title: "Delete captures"
 sidebar_position: 7
-draft: true
 ---
 
 # Delete captures

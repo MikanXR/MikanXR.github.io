@@ -1,7 +1,6 @@
 ---
 title: "Mod build"
 sidebar_position: 4
-draft: true
 ---
 
 # Mod build

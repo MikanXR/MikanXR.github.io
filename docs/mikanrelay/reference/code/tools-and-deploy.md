@@ -1,7 +1,6 @@
 ---
 title: "Tools and deploy"
 sidebar_position: 7
-draft: true
 ---
 
 # Tools and deploy

@@ -1,7 +1,6 @@
 ---
 title: "Opening the test project"
 sidebar_position: 4
-draft: true
 ---
 
 # Opening the test project

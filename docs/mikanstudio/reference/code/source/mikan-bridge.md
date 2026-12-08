@@ -1,7 +1,6 @@
 ---
 title: "MikanXR bridge"
 sidebar_position: 8
-draft: true
 ---
 
 # MikanXR bridge

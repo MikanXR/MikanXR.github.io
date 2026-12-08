@@ -1,7 +1,6 @@
 ---
 title: "Lobby"
 sidebar_position: 3
-draft: true
 ---
 
 # Lobby

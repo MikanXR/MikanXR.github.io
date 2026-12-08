@@ -1,7 +1,6 @@
 ---
 title: "Studio scene file"
 sidebar_position: 7
-draft: true
 ---
 
 # Studio scene file

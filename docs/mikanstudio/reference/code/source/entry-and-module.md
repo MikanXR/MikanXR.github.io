@@ -1,7 +1,6 @@
 ---
 title: "Entry and module"
 sidebar_position: 1
-draft: true
 ---
 
 # Entry and module

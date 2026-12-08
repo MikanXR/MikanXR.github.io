@@ -1,7 +1,6 @@
 ---
 title: "Tick and world model"
 sidebar_position: 2
-draft: true
 ---
 
 # Tick and world model

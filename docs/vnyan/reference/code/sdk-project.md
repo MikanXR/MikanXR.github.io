@@ -1,7 +1,6 @@
 ---
 title: "VNyan SDK project"
 sidebar_position: 3
-draft: true
 ---
 
 # VNyan SDK project

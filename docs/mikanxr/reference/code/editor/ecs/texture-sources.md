@@ -1,7 +1,6 @@
 ---
 title: "Texture sources"
 sidebar_position: 5
-draft: true
 ---
 
 # Texture sources

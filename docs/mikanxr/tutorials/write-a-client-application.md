@@ -1,7 +1,6 @@
 ---
 title: "Write a client application"
 sidebar_position: 10
-draft: true
 ---
 
 # Write a client application

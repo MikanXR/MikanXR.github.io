@@ -1,7 +1,6 @@
 ---
 title: "MikanMath"
 sidebar_position: 7
-draft: true
 ---
 
 # MikanMath

@@ -1,7 +1,6 @@
 ---
 title: "Editor client"
 sidebar_position: 5
-draft: true
 ---
 
 # Editor client

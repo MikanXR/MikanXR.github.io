@@ -1,7 +1,6 @@
 ---
 title: "MikanSharedTexture"
 sidebar_position: 3
-draft: true
 ---
 
 # MikanSharedTexture

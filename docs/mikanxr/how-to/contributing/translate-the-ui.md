@@ -1,7 +1,6 @@
 ---
 title: "Translate the UI"
 sidebar_position: 8
-draft: true
 ---
 
 # Translate the UI

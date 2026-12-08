@@ -1,7 +1,6 @@
 ---
 title: "MikanDMX"
 sidebar_position: 12
-draft: true
 ---
 
 # MikanDMX

@@ -1,7 +1,6 @@
 ---
 title: "Calibrate a webcam lens"
 sidebar_position: 1
-draft: true
 ---
 
 # Calibrate a webcam lens

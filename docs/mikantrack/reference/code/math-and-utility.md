@@ -1,7 +1,6 @@
 ---
 title: "Math and Utility"
 sidebar_position: 17
-draft: true
 ---
 
 # Math and Utility

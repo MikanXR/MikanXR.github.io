@@ -1,7 +1,6 @@
 ---
 title: "MikanGUI"
 sidebar_position: 11
-draft: true
 ---
 
 # MikanGUI

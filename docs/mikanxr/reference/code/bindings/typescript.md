@@ -1,7 +1,6 @@
 ---
 title: "TypeScript bindings"
 sidebar_position: 2
-draft: true
 ---
 
 # TypeScript bindings

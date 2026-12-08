@@ -1,7 +1,6 @@
 ---
 title: "Resources and localization sources"
 sidebar_position: 4
-draft: true
 ---
 
 # Resources and localization sources

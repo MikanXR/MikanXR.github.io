@@ -1,7 +1,6 @@
 ---
 title: "Scripts and release"
 sidebar_position: 6
-draft: true
 ---
 
 # Scripts and release

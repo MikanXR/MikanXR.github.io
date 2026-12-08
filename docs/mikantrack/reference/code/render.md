@@ -1,7 +1,6 @@
 ---
 title: "Render"
 sidebar_position: 15
-draft: true
 ---
 
 # Render

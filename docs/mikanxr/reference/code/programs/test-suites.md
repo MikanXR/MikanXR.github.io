@@ -1,7 +1,6 @@
 ---
 title: "Test suites"
 sidebar_position: 2
-draft: true
 ---
 
 # Test suites

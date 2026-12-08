@@ -1,7 +1,6 @@
 ---
 title: "Collab and online"
 sidebar_position: 9
-draft: true
 ---
 
 # Collab and online

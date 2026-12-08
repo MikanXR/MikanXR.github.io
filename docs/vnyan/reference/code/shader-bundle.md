@@ -1,7 +1,6 @@
 ---
 title: "Shader bundle"
 sidebar_position: 4
-draft: true
 ---
 
 # Shader bundle

@@ -1,7 +1,6 @@
 ---
 title: "Asset"
 sidebar_position: 12
-draft: true
 ---
 
 # Asset

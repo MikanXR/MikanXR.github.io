@@ -1,7 +1,6 @@
 ---
 title: "Build and tools"
 sidebar_position: 19
-draft: true
 ---
 
 # Build and tools

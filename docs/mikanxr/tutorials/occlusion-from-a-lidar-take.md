@@ -1,7 +1,6 @@
 ---
 title: "Occlude virtual objects with a LiDAR take"
 sidebar_position: 5
-draft: true
 ---
 
 # Occlude virtual objects with a LiDAR take

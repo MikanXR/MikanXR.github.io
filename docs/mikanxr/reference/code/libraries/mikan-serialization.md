@@ -1,7 +1,6 @@
 ---
 title: "MikanSerialization"
 sidebar_position: 2
-draft: true
 ---
 
 # MikanSerialization

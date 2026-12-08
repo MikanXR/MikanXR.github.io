@@ -1,7 +1,6 @@
 ---
 title: "C# bindings"
 sidebar_position: 1
-draft: true
 ---
 
 # C# bindings

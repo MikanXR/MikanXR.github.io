@@ -1,7 +1,6 @@
 ---
 title: "Client test apps"
 sidebar_position: 3
-draft: true
 ---
 
 # Client test apps

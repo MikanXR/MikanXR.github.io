@@ -1,7 +1,6 @@
 ---
 title: "Shoot a Still Camera capture"
 sidebar_position: 3
-draft: true
 ---
 
 # Shoot a Still Camera capture

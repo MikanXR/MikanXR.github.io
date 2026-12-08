@@ -1,7 +1,6 @@
 ---
 title: "Plugin source"
 sidebar_position: 2
-draft: true
 ---
 
 # Plugin source

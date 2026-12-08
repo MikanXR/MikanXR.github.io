@@ -1,7 +1,6 @@
 ---
 title: "Transactions"
 sidebar_position: 14
-draft: true
 ---
 
 # Transactions

@@ -1,7 +1,6 @@
 ---
 title: "Shaders"
 sidebar_position: 3
-draft: true
 ---
 
 # Shaders

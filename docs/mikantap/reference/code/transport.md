@@ -1,7 +1,6 @@
 ---
 title: "mikantap_transport"
 sidebar_position: 2
-draft: true
 ---
 
 # mikantap_transport

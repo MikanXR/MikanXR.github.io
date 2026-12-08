@@ -1,7 +1,6 @@
 ---
 title: "Move the avatar when the Mikan scene changes"
 sidebar_position: 2
-draft: true
 ---
 
 # Move the avatar when the Mikan scene changes

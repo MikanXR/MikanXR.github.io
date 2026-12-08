@@ -1,7 +1,6 @@
 ---
 title: "Client core"
 sidebar_position: 2
-draft: true
 ---
 
 # Client core

@@ -1,7 +1,6 @@
 ---
 title: "Track your hands with two overhead cameras"
 sidebar_position: 1
-draft: true
 ---
 
 # Track your hands with two overhead cameras

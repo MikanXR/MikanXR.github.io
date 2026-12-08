@@ -1,7 +1,6 @@
 ---
 title: "Scripts"
 sidebar_position: 3
-draft: true
 ---
 
 # Scripts

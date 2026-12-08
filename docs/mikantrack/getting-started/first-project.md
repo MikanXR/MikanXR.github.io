@@ -1,7 +1,6 @@
 ---
 title: "Your first project"
 sidebar_position: 3
-draft: true
 ---
 
 # Your first project

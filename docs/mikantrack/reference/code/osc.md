@@ -1,7 +1,6 @@
 ---
 title: "Osc"
 sidebar_position: 8
-draft: true
 ---
 
 # Osc

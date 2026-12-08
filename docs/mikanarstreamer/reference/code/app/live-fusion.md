@@ -1,7 +1,6 @@
 ---
 title: "Live mesh fusion"
 sidebar_position: 10
-draft: true
 ---
 
 # Live mesh fusion

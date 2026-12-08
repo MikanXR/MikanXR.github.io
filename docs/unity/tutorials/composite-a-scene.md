@@ -1,7 +1,6 @@
 ---
 title: "Composite a Unity scene over live video"
 sidebar_position: 1
-draft: true
 ---
 
 # Composite a Unity scene over live video

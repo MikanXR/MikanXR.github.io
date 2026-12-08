@@ -1,7 +1,6 @@
 ---
 title: "Stencils, shapes, and collision"
 sidebar_position: 7
-draft: true
 ---
 
 # Stencils, shapes, and collision

@@ -1,7 +1,6 @@
 ---
 title: "MikanTap app"
 sidebar_position: 4
-draft: true
 ---
 
 # MikanTap app

@@ -1,7 +1,6 @@
 ---
 title: "A tour of the editor"
 sidebar_position: 5
-draft: true
 ---
 
 # A tour of the editor

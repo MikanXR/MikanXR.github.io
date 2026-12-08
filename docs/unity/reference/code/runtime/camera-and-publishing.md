@@ -1,7 +1,6 @@
 ---
 title: "Camera and publishing"
 sidebar_position: 5
-draft: true
 ---
 
 # Camera and publishing

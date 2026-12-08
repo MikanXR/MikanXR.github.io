@@ -1,7 +1,6 @@
 ---
 title: "Read the logs"
 sidebar_position: 1
-draft: true
 ---
 
 # Read the logs

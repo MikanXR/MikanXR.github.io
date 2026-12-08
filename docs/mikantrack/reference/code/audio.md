@@ -1,7 +1,6 @@
 ---
 title: "Audio"
 sidebar_position: 11
-draft: true
 ---
 
 # Audio

@@ -1,7 +1,6 @@
 ---
 title: "Tools"
 sidebar_position: 3
-draft: true
 ---
 
 # Tools

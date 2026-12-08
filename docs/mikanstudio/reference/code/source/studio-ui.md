@@ -1,7 +1,6 @@
 ---
 title: "Studio UI"
 sidebar_position: 12
-draft: true
 ---
 
 # Studio UI

@@ -1,7 +1,6 @@
 ---
 title: "Config"
 sidebar_position: 5
-draft: true
 ---
 
 # Config

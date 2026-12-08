@@ -1,7 +1,6 @@
 ---
 title: "MikanClientCodeGen"
 sidebar_position: 1
-draft: true
 ---
 
 # MikanClientCodeGen

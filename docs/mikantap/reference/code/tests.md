@@ -1,7 +1,6 @@
 ---
 title: "Tests"
 sidebar_position: 7
-draft: true
 ---
 
 # Tests

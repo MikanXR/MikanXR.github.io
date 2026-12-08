@@ -1,7 +1,6 @@
 ---
 title: "Shoot a Track Camera take and use it in MikanXR"
 sidebar_position: 2
-draft: true
 ---
 
 # Shoot a Track Camera take and use it in MikanXR

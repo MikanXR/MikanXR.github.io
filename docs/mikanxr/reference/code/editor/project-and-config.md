@@ -1,7 +1,6 @@
 ---
 title: "Project and Config"
 sidebar_position: 13
-draft: true
 ---
 
 # Project and Config

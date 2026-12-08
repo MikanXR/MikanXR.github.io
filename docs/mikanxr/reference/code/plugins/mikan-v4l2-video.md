@@ -1,7 +1,6 @@
 ---
 title: "MikanV4L2Video"
 sidebar_position: 3
-draft: true
 ---
 
 # MikanV4L2Video

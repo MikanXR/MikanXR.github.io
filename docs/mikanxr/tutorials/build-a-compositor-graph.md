@@ -1,7 +1,6 @@
 ---
 title: "Build a compositor graph"
 sidebar_position: 7
-draft: true
 ---
 
 # Build a compositor graph
