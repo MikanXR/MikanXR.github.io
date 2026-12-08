@@ -456,5 +456,8 @@
   },
   "home.project.mikanarstreamer.description": {
     "message": "カメラの映像とトラッキングした姿勢を MikanXR エディターへ送信し、エディターの合成映像を iPhone に表示する iPhone アプリです。"
+  },
+  "home.project.mikanrelay.description": {
+    "message": "MikanXR のリモートクライアントと MikanStudio のコラボセッションが合流するロビーを提供し、ピア接続のフォールバック先となる TURN サーバーを配布するリレーサービスです。"
   }
 }
