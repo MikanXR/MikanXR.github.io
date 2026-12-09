@@ -88,6 +88,7 @@ const projects: ProjectCardProps[] = [
   },
   {
     title: 'MikanRelay',
+    image: '/img/splash/mikanrelay.png',
     status: 'preview',
     description: (
       <Translate id="home.project.mikanrelay.description">
