@@ -16,7 +16,11 @@ const demoVideoUrl =
 const githubLabel = <Translate id="home.link.github">GitHub</Translate>;
 const docsLabel = <Translate id="home.link.docs">Docs</Translate>;
 
-const projects: ProjectCardProps[] = [
+// A hidden project keeps its entry but gets no card, for a project whose
+// docs are not published yet.
+type ProjectEntry = ProjectCardProps & {hidden?: boolean};
+
+const allProjects: ProjectEntry[] = [
   {
     title: 'MikanXR',
     image: '/img/splash/mikanxr.png',
@@ -37,6 +41,7 @@ const projects: ProjectCardProps[] = [
     title: 'MikanTrack',
     image: '/img/splash/mikantrack.png',
     status: 'comingSoon',
+    hidden: true,
     description: (
       <Translate id="home.project.mikantrack.description">
         GPU hand and upper-body tracking from one or more webcams, streamed
@@ -49,6 +54,7 @@ const projects: ProjectCardProps[] = [
     title: 'MikanStudio',
     image: '/img/splash/mikanstudio.png',
     status: 'comingSoon',
+    hidden: true,
     description: (
       <Translate id="home.project.mikanstudio.description">
         A VTubing studio application built on Unreal Engine and MikanXR.
@@ -103,6 +109,10 @@ const projects: ProjectCardProps[] = [
     ],
   },
 ];
+
+const projects: ProjectCardProps[] = allProjects
+  .filter(({hidden}) => !hidden)
+  .map(({hidden, ...card}) => card);
 
 const integrations: ProjectCardProps[] = [
   {
