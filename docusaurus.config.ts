@@ -16,7 +16,7 @@ const allProductDocs = [
   {id: 'mikantrack', label: 'MikanTrack', hidden: true},
   {id: 'mikanstudio', label: 'MikanStudio', hidden: true},
   {id: 'mikantap', label: 'MikanTap'},
-  {id: 'mikanarstreamer', label: 'MikanARStreamer'},
+  {id: 'mikanarstreamer', label: 'MikanARStreamer', hidden: true},
   {id: 'mikanrelay', label: 'MikanRelay'},
   {id: 'unreal', label: 'Unreal Engine plugin'},
   {id: 'unity', label: 'Unity package'},

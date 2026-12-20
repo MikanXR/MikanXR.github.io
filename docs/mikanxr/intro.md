@@ -1,12 +1,16 @@
 ---
 sidebar_position: 1
 slug: /
-title: Introduction
+title: Introduction to MikanXR
 ---
+
+# What is MikanXR?
+
+MikanXR is a Windows tool for mixed reality camera calibration and video compositing. The editor calibrates a physical camera against your VR tracking system, then composites the layers that client applications render over the live video feed.
+
 
 # MikanXR
 
-MikanXR is a Windows tool for mixed reality camera calibration and video compositing. The editor calibrates a physical camera against your VR tracking system, then composites the layers that client applications render over the live video feed.
 
 :::warning[Under development]
 
