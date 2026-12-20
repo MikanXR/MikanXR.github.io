@@ -81,6 +81,7 @@ const allProjects: ProjectEntry[] = [
     title: 'MikanARStreamer',
     image: '/img/splash/mikanarstreamer.png',
     status: 'preview',
+    hidden: true,
     description: (
       <Translate id="home.project.mikanarstreamer.description">
         An iPhone app that streams its camera's video and tracked pose to a
