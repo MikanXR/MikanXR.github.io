@@ -10,9 +10,11 @@ const repoEditUrl = 'https://github.com/MikanXR/MikanXR.github.io/edit/main/';
 // sidebar, and its own route under /docs/. The MikanXR instance is the preset's
 // default instance, the others are added as plugins. Branding is not a product,
 // but it covers every product, so it is an instance of its own beside them.
-const productDocs = [
-  {id: 'mikantrack', label: 'MikanTrack'},
-  {id: 'mikanstudio', label: 'MikanStudio'},
+// A hidden product keeps its folder but builds no pages and gets no navbar,
+// footer, or search entry, for a product whose docs are not ready to publish.
+const allProductDocs = [
+  {id: 'mikantrack', label: 'MikanTrack', hidden: true},
+  {id: 'mikanstudio', label: 'MikanStudio', hidden: true},
   {id: 'mikantap', label: 'MikanTap'},
   {id: 'mikanarstreamer', label: 'MikanARStreamer'},
   {id: 'mikanrelay', label: 'MikanRelay'},
@@ -22,6 +24,8 @@ const productDocs = [
   {id: 'warudo', label: 'Warudo mod'},
   {id: 'branding', label: 'Branding'},
 ];
+
+const productDocs = allProductDocs.filter(({hidden}) => !hidden);
 
 const config: Config = {
   title: 'MikanXR',

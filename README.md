@@ -31,8 +31,10 @@ Inside each product's docs, pages are grouped into tutorials, how-to guides, ref
 ## Adding a product
 
 1. Create `docs/<product>/intro.md` with `slug: /` in its front matter.
-2. Add `{id: '<product>', label: '<Product>'}` to `productDocs` in `docusaurus.config.ts`.
-3. Add its card to `projects` in `src/pages/index.tsx`.
+2. Add `{id: '<product>', label: '<Product>'}` to `allProductDocs` in `docusaurus.config.ts`.
+3. Add its card to `allProjects` in `src/pages/index.tsx`.
+
+To take a product off the site without deleting its docs, set `hidden: true` on its entry in `allProductDocs` in `docusaurus.config.ts` and on its card in `allProjects`. Its pages are not built, and it gets no card, navbar, footer, or search entry. MikanTrack and MikanStudio are hidden this way while their docs settle.
 
 ## Translations
 
