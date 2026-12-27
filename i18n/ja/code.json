@@ -41,11 +41,11 @@
   "home.hero.notice.body": {
     "message": "MikanXR はまだ開発の初期段階にあり、実用できる状態ではありません。不具合があることをご了承ください。"
   },
-  "home.demo.alt": {
-    "message": "トラッキングされたキャリブレーションマットに対してカメラをキャリブレーションしている MikanXR エディター"
+  "home.demo.title": {
+    "message": "MikanXR の紹介動画"
   },
   "home.demo.caption": {
-    "message": "MikanXR エディターでのカメラキャリブレーション。クリックするとデモ動画を再生します。"
+    "message": "MikanXR の紹介動画です。"
   },
   "home.contact.title": {
     "message": "お問い合わせ"

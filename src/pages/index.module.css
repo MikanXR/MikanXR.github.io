@@ -56,10 +56,10 @@
   margin: 3rem auto 0;
 }
 
-.demo img {
+.demo iframe {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 16 / 9;
   border: 1px solid var(--mikan-line);
   border-radius: 10px;
 }

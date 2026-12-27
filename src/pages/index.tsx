@@ -10,8 +10,7 @@ import ProjectCard, {type ProjectCardProps} from '@site/src/components/ProjectCa
 
 import styles from './index.module.css';
 
-const demoVideoUrl =
-  'https://user-images.githubusercontent.com/3753542/186327162-e775ed7c-5caa-484b-afee-804d27fa2b6a.mp4';
+const demoVideoUrl = 'https://www.youtube.com/embed/pV1JAdLGwp8';
 
 const githubLabel = <Translate id="home.link.github">GitHub</Translate>;
 const docsLabel = <Translate id="home.link.docs">Docs</Translate>;
@@ -223,20 +222,19 @@ function Demo(): ReactNode {
   return (
     <section className="container">
       <figure className={styles.demo}>
-        <a href={demoVideoUrl}>
-          <img
-            src={useBaseUrl('/img/demo.png')}
-            alt={translate({
-              id: 'home.demo.alt',
-              message:
-                'The MikanXR editor calibrating a camera against a tracked calibration mat',
-            })}
-          />
-        </a>
+        <iframe
+          src={demoVideoUrl}
+          title={translate({
+            id: 'home.demo.title',
+            message: 'MikanXR introduction video',
+          })}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
         <figcaption>
           <Translate id="home.demo.caption">
-            Camera calibration in the MikanXR editor. Click to play the demo
-            video.
+            An introduction to MikanXR.
           </Translate>
         </figcaption>
       </figure>
