@@ -35,6 +35,10 @@
     "message": "ブランディング",
     "description": "Navbar item with label Branding"
   },
+  "item.label.Editing these docs": {
+    "message": "このドキュメントの編集",
+    "description": "Navbar item with label Editing these docs"
+  },
   "item.label.MikanTap": {
     "message": "MikanTap",
     "description": "Navbar item with label MikanTap"

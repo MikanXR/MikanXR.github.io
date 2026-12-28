@@ -23,6 +23,7 @@ const allProductDocs = [
   {id: 'vnyan', label: 'VNyan plugin'},
   {id: 'warudo', label: 'Warudo mod'},
   {id: 'branding', label: 'Branding'},
+  {id: 'docusaurus', label: 'Editing these docs'},
 ];
 
 const productDocs = allProductDocs.filter(({hidden}) => !hidden);

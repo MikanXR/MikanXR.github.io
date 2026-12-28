@@ -54,5 +54,9 @@
   "link.item.label.MikanARStreamer": {
     "message": "MikanARStreamer",
     "description": "The label of footer link with label=MikanARStreamer linking to /docs/mikanarstreamer"
+  },
+  "link.item.label.Editing these docs": {
+    "message": "このドキュメントの編集",
+    "description": "The label of footer link with label=Editing these docs linking to /docs/docusaurus"
   }
 }
