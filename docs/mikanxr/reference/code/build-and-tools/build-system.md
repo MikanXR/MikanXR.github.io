@@ -23,7 +23,6 @@ sidebar_position: 1
 - `Version`
 - `ThirdParty`
 - `Branding`
-- `Installer`
 - `ClientSdk`
 - `Symbols`
 - `LinuxRuntimeBundle`

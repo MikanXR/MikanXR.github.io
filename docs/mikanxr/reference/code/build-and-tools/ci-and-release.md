@@ -12,8 +12,6 @@ sidebar_position: 2
 
 ## Release artifacts
 
-## Installer
-
 ## Client SDK package
 
 ## Symbols
